@@ -54,3 +54,5 @@ The script will:
 - Download the best available 1080p video + audio.
 - Merge them into a single .mp4 file.
 - Save the final files in the current folder.
+
+### I did this for my DJ girlfriend, feel free to fork/download this
